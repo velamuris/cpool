@@ -64,8 +64,4 @@ numThreads * queriesPerThread
 3. Set environment variables (or keep `.env` in project root).
 4. Run `JavaPoolingToggle`.
 
-## Notes
 
-- Credentials should never be hardcoded in source files.
-- Do not commit `.env` to GitHub.
-- `out/` and IDE-generated files are build/editor artifacts and should not be committed.
